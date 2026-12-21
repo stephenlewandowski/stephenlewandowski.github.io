@@ -332,6 +332,19 @@ footer p { margin: 0; }
 .basin-feature .button-light { margin-top: 0; }
 .basin-overview .basin-map-figure { margin-bottom: 0; }
 
+.field-note li a { text-decoration: underline; text-decoration-color: #66869b; text-underline-offset: .2em; }
+.field-note li a:is(:hover, :focus-visible) { color: var(--gold); text-decoration-color: currentColor; }
+.topic-index { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.topic-index div { border-top: 2px solid var(--teal); padding-top: 1rem; }
+.topic-index .section-kicker { margin-bottom: .5rem; }
+.topic-index a { display: flex; align-items: center; min-height: 44px; padding: .5rem 0; background: transparent; border: 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 900px) {
+  .topic-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .topic-index { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 900px) {
   .hero, .about, .content-grid, .section-heading, .archive, .contact-band, .split-panel, .cv-section, .context-standard, .artifact-header, .artifact-layout { grid-template-columns: 1fr; }
   .hero { min-height: auto; gap: 4rem; }
